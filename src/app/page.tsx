@@ -45,7 +45,7 @@ export default function Home() {
         setLoading(false);
       },
       (error) => {
-        console.error("Error getting location: ", error);
+        console.error("Error getting location:", error.message);
         // If location is denied or fails, show offers in default order
         setSortedOffers(allOffers);
         setLoading(false);
